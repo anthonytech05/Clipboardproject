@@ -1,0 +1,399 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.hero-section{
+    background-image: url(images/bg-header-desktop.png) ;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.sound img{
+    padding: 30px 650px;
+}
+
+.sound h2{
+    font-size: 40px;
+    padding: 10px 420px;
+}
+
+.sound p{
+    width: 90%;
+    padding: 10px 400px;
+    color: grey;
+    text-align: center;
+}
+
+.btn{
+    padding: 10px 50px;
+    background-color: hsl(171, 66%, 44%);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    margin-left: 470px;
+    margin-right: 30px;
+    margin-top: 30px;
+}
+
+.btn2{
+    padding: 10px 50px;
+    background-color:  hsl(233, 100%, 69%);
+    color: white;
+    border: none;
+    border-radius: 40px;
+}
+/*section ends here*/
+
+.head-section .head-text h3{
+    padding: 10px 480px;
+    margin-top: 40px;
+    font-size: 30px;
+
+}
+
+.head-section .head-text p{
+    padding: 10px 400px;
+    width: 95%;
+    color: grey;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+main{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 50px;
+    margin-top: 40px;
+}
+
+main img{
+    width: 650px;
+    height: 600px;
+}
+
+main .city{
+    align-items: center;
+    margin-top: 70px;
+    margin-right: 50px;
+    line-height: 1.5;
+}
+
+.group .city p{
+    width: 60%;
+    margin-top: 10px;
+    color: grey;
+}
+/* main ends here */
+
+.article-section .section h3{
+    font-size: 30px;
+    margin-top: 100px;
+    padding: 10px 500px;
+}
+
+.article-section .section p{
+    padding: 10px 430px;
+    color: grey;
+    
+}
+
+.article-section img{
+    width: 600px;
+    margin-left: 380px;
+    margin-top: 30px;
+  
+}
+/* article ends here */
+
+
+.card-section{
+    padding: 10px 500px;
+    margin: 20px 0;
+}
+
+.card-text p{
+    color: grey;
+    margin: 20px 0;
+}
+
+/*section ends here  */
+
+.call{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 90px;
+    gap: 30px;
+}
+
+.call img{
+    margin-left: 70px;
+    margin-top: 50px;
+}
+
+.call h2{
+    margin: 30px 0;
+}
+
+.call p{
+    color: grey;
+    width: 60%;
+    text-align: center;
+}
+/* div ends here */
+
+.car{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 95px;
+    margin-top: 70px;
+    align-items: center;
+}
+/* figure ends here */
+
+.clip{
+    padding-left: 450px;
+    margin-top: 80px;
+}
+
+.clip h3{
+    font-size: 30px;
+    /* margin: 20px 0; */
+    padding-left: 50px;
+}
+
+.clip p{
+    color: grey;
+    margin-top: 20px;
+    line-height: 1.5;
+    width: 50%;
+    text-align: center;
+    padding-left: 50px;
+}
+
+.guide{
+    padding: 10px 50px;
+    background-color: hsl(171, 66%, 44%);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    margin-left: 40px;
+    margin-right: 30px;
+    margin-top: 30px;
+}
+
+.guide2{
+    padding: 10px 50px;
+    background-color:  hsl(233, 100%, 69%);
+    color: white;
+    border: none;
+    border-radius: 40px;
+}
+/* header ends here */
+
+.form{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 0;
+    margin-top: 70px;
+    background-color: hsl(210, 1%, 70%);
+    
+}
+
+.form img{
+    width: 70px;
+}
+
+.form ul li{
+    list-style: none;
+}
+
+.form ul li a{
+    text-decoration: none;
+    line-height: 2;
+    color: grey;
+}
+
+.join img{
+    width: 40px;
+    padding-right: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+/* media query starts here */
+@media screen and (max-width:850px){
+    .hero-section{
+        flex-direction: column;
+
+    }
+
+    .sound img{
+        padding: 10px 100px;
+    }
+
+    .sound h2{
+        font-size: 25px;
+        padding: 5px 56px;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .sound p{
+        width: 100%;
+        padding: 5px 20px;
+    }
+
+    .btn{
+         margin-left: 50px;
+         margin-top: 20px;
+
+    }
+
+    .btn2{
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+
+    .head-section .head-text h3{
+        padding: 0px 100px;
+        text-align: center;
+    }
+
+    .head-section .head-text p{
+        width: 100%;
+        padding: 10px 50px;
+        text-align: center;
+        line-height: 1.5;
+    }
+
+    main{
+        flex-direction: column;
+
+        
+    }
+
+    main img{
+        width: 115%;
+        padding: 0 30px;
+        margin-right: 450px;
+        align-items: center;
+    }
+
+    main .city{
+        margin: 20px 95px;
+    }
+
+    .group .city p{
+        width: 150%;
+        
+    }
+
+    .article-section .section h3{
+        padding: 0px 100px;
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .article-section .section p{
+        padding: 10px 89px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .article-section img{
+        width: 300px;
+        margin-left: 40px;
+    }
+
+    .card-section{
+        padding: 10px 100px;
+        align-items: center;
+
+    }
+
+    .call{
+        flex-direction: column;
+        padding: 10px 85px;
+    }
+
+    .call img{
+        margin-left: 70px;
+    }
+
+    .call h2{
+        margin: 20px 15px;
+    }
+
+    .call p{
+        width: 100%;
+        text-align: center;
+    }
+
+    .car{
+        flex-direction: column;
+        gap: 50px;
+        padding: 10px 70px;
+
+    }
+
+    .clip{
+        padding: 20px 50px;
+        margin-top: 20px;
+    }
+
+    .clip h3{
+        font-size: 25px;
+    }
+
+    .clip p{
+        width: 100%;
+        text-align: center;
+        padding-left: 20px;
+    
+    }
+
+    .guide{
+        margin-left: 15px;
+        padding-left: 80px;
+        
+    }
+
+    .guide2{
+        margin: 30px 15px;
+    }
+
+    .form{
+        flex-direction: column;
+        padding: 10px 130px;
+        gap: 10px;
+    }
+
+    .form img{
+        width: 50%;
+        margin-top: 20px;
+    }
+
+    .form ul li a{
+        line-height: 2;
+    }
+
+    .join img{
+        width: 40px;
+        margin-bottom: 20px;
+    }
+
+}
